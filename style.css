@@ -1,0 +1,90 @@
+*{
+    margin:0px;
+    padding: 0px;
+    text-align: center;
+}
+body{
+    background-color: #FDF4AF;
+}
+
+h1{
+    text-shadow: 2px 2px 4px rgb(129, 148, 152);
+}
+
+.nav{
+    height: 5rem;
+    background-color: rgb(5, 27, 46);
+    text-align: center;
+    line-height: 5rem;
+    color:white;
+    
+}
+.box:hover{
+    opacity: 0.5;
+    background-color: darkblue;
+}
+
+.BOX{
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    gap : 3rem;
+    margin-top: 4rem;
+}
+
+.box{
+    height:180px;
+    width:180px;
+    border-radius: 50%;
+    display:flex;
+    justify-content: center;
+    align-items:center;
+}
+
+img{
+    height:160px;
+    width:160px;
+    object-fit: cover;
+    padding:0px;
+    border-radius: 50%;
+    border: 4px dotted rgb(129, 35, 108);
+    
+}
+
+.Score-Board{
+    display:flex;
+    justify-content: center;
+    align-items:center;
+    margin-top:3rem;
+}
+
+.score{
+    margin:2rem;
+    font-size:2rem;
+}
+
+#c-scores, #y-scores{
+    font-size: 4rem;
+    text-shadow: 2px 2px 5px rgba(8, 72, 88, 0.488);
+}
+
+#you, #comp{
+    text-shadow: 2px 2px 5px rgba(10, 165, 204, 0.488);
+}
+
+.msg-container{
+    margin-top: 5rem;
+}
+
+#msg{
+    background-color: #A5E9DD;
+    display: inline;
+    font-size:3rem;
+    padding:0.8rem;
+    border-radius:12px;
+}
+
+.msg-container:hover{
+    text-shadow: #ffcc00 1px 0 10px;
+    opacity:0.8;
+}
