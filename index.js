@@ -1,5 +1,7 @@
 let userScore = 0;
 let compScore = 0;
+let Yscore = document.querySelector("#y-scores");
+let Cscore = document.querySelector("#c-scores");
 const msg = document.querySelector("#msg");
 
 const choices = document.querySelectorAll(".box");
@@ -12,10 +14,14 @@ const Draw = () =>{
 
 const showWinner = (userWin,userChoice,compChoice) =>{
     if(userWin){
+        userScore++;
+        Yscore.innerText = userScore;
         msg.innerText = `You win! Your ${userChoice} beats ${compChoice}`;
         msg.style.backgroundColor = "green";
     }
     else{
+        compScore++;
+        Cscore.innerText = compScore;
         msg.innerText = `you Lose!${compChoice} beats your ${userChoice}`;
         msg.style.backgroundColor = "red";
     }
